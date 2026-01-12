@@ -1,7 +1,7 @@
 # Source - https://stackoverflow.com/a
 # Posted by Akash Shendage, modified by community. See post 'Timeline' for change history
 # Retrieved 2026-01-12, License - CC BY-SA 4.0
-
+# https://stackoverflow.com/questions/19860047/python-tkinter-scrollbar-for-entire-window
 
 from tkinter import *
 
